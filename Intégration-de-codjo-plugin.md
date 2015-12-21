@@ -58,9 +58,8 @@ public static void main(String[[]] arguments) {
 ```
 
 ### Configuration client
-{note:title=Under construction}
-Voir la librairie mad qui permet de construire aussi un client gui (avec un menu...).
-{note}
+Voir la librairie mad qui permet de construire aussi un client gui (avec un menu...).<br/>
+
 Déclaration de la dépendance dans le ```pom.xml``` du projet et éventuellement du script de lancement unix
 ```xml
 <dependencies>
