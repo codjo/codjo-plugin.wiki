@@ -24,7 +24,6 @@ public class MyCustomizerPlugin extends AbstractApplicationPlugin implements App
   }
 ```
 
-{anchor:MainBehaviour}
 ### MainBehaviour
 It is available in ```ApplicationCore```.
 
